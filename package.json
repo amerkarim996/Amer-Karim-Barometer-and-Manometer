@@ -1,0 +1,10 @@
+{
+  "name": "amer-karim-barometer-and-manometer",
+  "version": "1.0.0",
+  "description": "Measuring pressure in Arabic: the mercury barometer column, why water needs a ten metre tube, the manometer difference for a gauge pressure, and absolute against gauge",
+  "main": "lib.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["physics", "pressure", "barometer", "manometer", "arabic", "thanawiya"],
+  "author": "Amer Karim",
+  "license": "MIT"
+}
